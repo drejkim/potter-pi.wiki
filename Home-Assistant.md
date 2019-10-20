@@ -4,8 +4,6 @@ The [Getting started guide](https://www.home-assistant.io/getting-started/) has 
 
 ## Adding Automations
 
-### Configuring automations in the Home Assistant interface
-
 Potter Pi leverages [Home Assistant Automations](https://www.home-assistant.io/getting-started/automation/) to trigger actions based on the cast spell.
 
 Here's a list of the automations created for this page as of this writing:
@@ -18,7 +16,7 @@ This image shows the actions associated with Lumos:
 
 It's very easy to customize based on whatever smart devices you have in your home.
 
-### Using the automations
+## Using the Automations
 
 Update the `triggers` dictionary in `hass/triggers.py`. The keys are the spells and the values are the Home Assistant entity IDs:
 
