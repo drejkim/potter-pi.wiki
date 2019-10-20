@@ -24,4 +24,4 @@ In theory, this can run on the Pi powering the IR Camera System, but you will ge
 
 ### Home Assistant
 
-[Home Assistant]https://github.com/drejkim/potter-pi/wiki/Home-Assistant) is an open source home automation framework that runs on a local server (in this case, a different Raspberry Pi). You can organize all your smart devices and set up rules to trigger various automations. In this project, automations have been set up for each spell: Lumos, Nox, and Revelio. When a spell has been cast by the Magic Software, the appropriate automation is triggered.
+[Home Assistant](https://github.com/drejkim/potter-pi/wiki/Home-Assistant) is an open source home automation framework that runs on a local server (in this case, a different Raspberry Pi). You can organize all your smart devices and set up rules to trigger various automations. In this project, automations have been set up for each spell: Lumos, Nox, and Revelio. When a spell has been cast by the Magic Software, the appropriate automation is triggered.
