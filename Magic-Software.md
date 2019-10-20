@@ -28,6 +28,20 @@ To install OpenCV and have it work with a Python virtual environment, see the [p
 
 ## Usage
 
+### Creating `.env` file
+
+Copy `.env.example` as `.env`:
+
+```bash
+cp .env.example .env
+```
+
+Make sure to update the listed Home Assistant parameters.
+
+### Running the main Python script
+
+Then, run the main script with the IR camera system video stream URL as a command-line argument:
+
 ```bash
 python main.py http://raspberrypi.local:8080/?action=stream
 ```
