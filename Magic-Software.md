@@ -89,3 +89,14 @@ From the `training` directory, run the following script:
 
 python test_model.py
 ```
+
+### Using the new model
+
+In `main.py` update the following lines with the new model file (`.h5`) and classes file (`.json`):
+
+```py
+spell_classifier = SpellClassifier(
+    'models/spell_detector_model.h5',
+    'models/spell_detector_classes.json'
+)
+```
