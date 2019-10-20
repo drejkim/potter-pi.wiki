@@ -14,7 +14,7 @@ The [Magic Software](https://github.com/drejkim/potter-pi/wiki/Magic-Software) p
 
 The software can detect three spells and can be easily extended to add more:
 
-| **Spell** | **Image** |
+| **Spell** | **Wand Pattern** |
 |-----------|---|
 | Lumos     | ![Lumos](https://media.githubusercontent.com/media/drejkim/potter-pi/master/data/test/lumos/pattern_1570831366.830365.png) |
 | Nox       | ![Nox](https://media.githubusercontent.com/media/drejkim/potter-pi/master/data/test/nox/pattern_1570831758.995819.png)   |
