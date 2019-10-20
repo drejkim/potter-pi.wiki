@@ -6,7 +6,7 @@ The [Getting started guide](https://www.home-assistant.io/getting-started/) has 
 
 Potter Pi leverages [Home Assistant Automations](https://www.home-assistant.io/getting-started/automation/) to trigger actions based on the cast spell.
 
-Here's a list of the automations created for this page as of this writing:
+Here's a list of the automations created for this project as of this writing:
 
 ![Home Assistant Automation Editor](https://media.githubusercontent.com/media/drejkim/potter-pi/master/assets/home-assistant-automation-editor.png)
 
