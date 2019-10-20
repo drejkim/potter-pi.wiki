@@ -10,7 +10,7 @@ Here's a list of the automations created for this project as of this writing:
 
 ![Home Assistant Automation Editor](https://media.githubusercontent.com/media/drejkim/potter-pi/master/assets/home-assistant-automation-editor.png)
 
-This image shows the actions associated with Lumos:
+This image shows the actions for casting Lumos:
 
 ![Home Assistant Automation Editor](https://media.githubusercontent.com/media/drejkim/potter-pi/master/assets/home-assistant-lumos.png)
 
