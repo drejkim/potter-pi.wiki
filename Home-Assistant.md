@@ -1,6 +1,6 @@
 ## Getting Started with Home Assistant
 
-The [Getting started guide](https://www.home-assistant.io/getting-started/) has a great walkthrough to get a dedicated Raspberry Pi server running on your local network.
+The [Getting started guide](https://www.home-assistant.io/getting-started/) has a great walkthrough to get a dedicated Raspberry Pi server running on your local network. You can then connect supported smart devices, e.g. Google Home Mini, Philips Hue lights, Wemo switches.
 
 ## Adding Automations
 
