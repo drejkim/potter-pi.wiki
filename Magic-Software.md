@@ -2,6 +2,7 @@
 
 * Python 3.7.4
 * OpenCV 4.1.2
+* TensorFlow 2.0.0
 
 ## Installation
 
@@ -37,3 +38,54 @@ Keys available on any open window:
 
 * `S` - Save wand pattern as an image (for data collection; saves to `./data/` directory)
 * `Q` - Quit
+
+## Training the Spell Classifier Model
+
+### Data structure
+
+Organize the wand pattern images in the `./data/` directory with the following structure:
+
+```
+# data directory
+.
+├── test
+│   ├── lumos
+│   ├── nox
+│   ├── revelio
+│   ├── unknown
+│   .
+│   └── <spell>
+│ 
+└── train
+    ├── lumos
+    ├── nox
+    ├── revelio
+    ├── unknown
+    .
+    └── <spell>
+```
+
+Use an 80-20 training-to-test split to start.
+
+### Build a new model
+
+From the `training` directory, run the following script:
+
+```bash
+# Update the following lines with new filenames...
+#     model.save('../models/spell_detector_model_new.h5')
+#     save_class_labels(train_data_gen.class_indices, '../models/spell_detector_classes.json')
+
+python build_model.py
+```
+
+### Testing a model
+
+From the `training` directory, run the following script:
+
+```bash
+# Update the following line with the desired model filename to test:
+#     model = tf.keras.models.load_model('../models/spell_detector_model.h5')
+
+python test_model.py
+```
