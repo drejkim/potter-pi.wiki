@@ -4,7 +4,7 @@ The [Getting started guide](https://www.home-assistant.io/getting-started/) has 
 
 ## Adding Automations
 
-Potter Pi leverages [Home Assistant Automations](https://www.home-assistant.io/getting-started/automation/) to trigger actions based on the cast spell.
+Potter Pi leverages [Home Assistant Automations](https://www.home-assistant.io/getting-started/automation/) to trigger actions based on the cast spell. It's very easy to customize based on whatever smart devices you have in your home.
 
 Here's a list of the automations created for this project as of this writing:
 
@@ -13,8 +13,6 @@ Here's a list of the automations created for this project as of this writing:
 This image shows the actions for casting Lumos:
 
 ![Home Assistant Automation Editor](https://media.githubusercontent.com/media/drejkim/potter-pi/master/assets/home-assistant-lumos.png)
-
-It's very easy to customize based on whatever smart devices you have in your home.
 
 ## Using the Automations
 
