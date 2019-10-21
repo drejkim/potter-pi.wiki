@@ -53,6 +53,40 @@ Keys available on any open window:
 * `S` - Save wand pattern as an image (for data collection; saves to `./data/` directory)
 * `Q` - Quit
 
+## Updating the Spell Detection Parameters
+
+Potter Pi works best in a room without too much backlight.
+
+You can also update the parameters in `magic/detector.py` that best work for your environment:
+
+```py
+def __init__(self, video_src, spell_classifier, spellcaster):
+    ...
+
+    # Background subtraction properties
+    self.background_subtractor = cv.createBackgroundSubtractorMOG2(history=100, varThreshold=50, detectShadows=False)
+
+    # Detection & tracking properties
+    self.update_interval = 5
+    self.feature_params = dict(
+        maxCorners = 5,
+        qualityLevel = 0.01,
+        minDistance = 30)
+    self.lk_params = dict(
+        winSize  = (25, 25),
+        maxLevel = 7,
+        criteria = (cv.TERM_CRITERIA_EPS | cv.TERM_CRITERIA_COUNT, 10, 0.03))
+
+    ...
+```
+
+You can also disable background subtraction in `main.py` if desired:
+
+```py
+# Set is_remove_background_enabled to False
+SpellDetector(video_src, spell_classifier, spellcaster).run(is_remove_background_enabled=False)
+```
+
 ## Training the Spell Classifier Model
 
 ### Data structure
