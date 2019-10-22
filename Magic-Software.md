@@ -55,9 +55,9 @@ Keys available on any open window:
 
 ## Updating the Spell Detection Parameters
 
-Potter Pi works best in a room without too much backlight.
+Potter Pi works best in a room without too much light, e.g. sunlight, a bright lamp.
 
-You can also update the parameters in `magic/detector.py` that best work for your environment:
+Based on your environment, experiment with the parameters in `magic/detector.py` to figure out what works best:
 
 ```py
 def __init__(self, video_src, spell_classifier, spellcaster):
@@ -80,7 +80,7 @@ def __init__(self, video_src, spell_classifier, spellcaster):
     ...
 ```
 
-You can also disable background subtraction in `main.py` if desired:
+If you’re running into performance issues, consider disabling background subtraction in `main.py`:
 
 ```py
 # Set is_remove_background_enabled to False
