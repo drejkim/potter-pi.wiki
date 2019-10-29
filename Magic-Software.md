@@ -55,8 +55,6 @@ Keys available on any open window:
 
 ## Updating the Spell Detection Parameters
 
-Potter Pi works best in a room without too much light, e.g. sunlight, a bright lamp.
-
 Based on your environment, experiment with the parameters in `magic/detector.py` to figure out what works best:
 
 ```py
@@ -148,3 +146,10 @@ spell_classifier = SpellClassifier(
     'models/spell_detector_classes.json'
 )
 ```
+
+## Limitations
+
+* Potter Pi works best in a room without too much light, e.g. sunlight, a bright lamp.
+* Some wand patterns that are clearly incorrect will get classified as one of the known spells. Spell detection gets better with more images used to train the classifier. Try saving more images to improve the model accuracy.
+* An **unknown** class is used to handle unrecognized spells. This may not necessarily scale well if more classes are added. In the future, it may be better to use thresholding to classify spells as unknown.
+* Spells are classified based on a static image. In reality, spells have a start and an end point. Future improvements can utilize video classification or time series methods to create more sophisticated models for classifying spells.
