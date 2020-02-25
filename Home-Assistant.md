@@ -8,11 +8,11 @@ Potter Pi leverages [Home Assistant Automations](https://www.home-assistant.io/g
 
 Here's a list of the automations created for this project as of this writing:
 
-![Home Assistant Automation Editor](https://media.githubusercontent.com/media/drejkim/potter-pi/master/assets/home-assistant-automation-editor.png)
+![Home Assistant Automation Editor](https://media.githubusercontent.com/media/estherjk/potter-pi/master/assets/home-assistant-automation-editor.png)
 
 This image shows the actions for casting Lumos:
 
-![Home Assistant Automation Editor](https://media.githubusercontent.com/media/drejkim/potter-pi/master/assets/home-assistant-lumos.png)
+![Home Assistant Automation Editor](https://media.githubusercontent.com/media/estherjk/potter-pi/master/assets/home-assistant-lumos.png)
 
 ## Using the Automations
 
