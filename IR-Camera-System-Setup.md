@@ -17,7 +17,7 @@ If you look closely at an [interactive Harry Potter wand](https://shop.universal
 
 ## Setting up the Pi
 
-Check out the [rpi-setup](https://github.com/drejkim/rpi-setup) repo to set up a fresh Pi.
+Check out the [rpi-setup](https://github.com/estherjk/rpi-setup) repo to set up a fresh Pi.
 
 ## Camera configuration
 
@@ -78,7 +78,7 @@ The calculated resistor value = 190&#8486;. The nearest resistor value that I ha
 
 To test that the IR LED is functional, wire up the following circuit on a breadboard:
 
-![IR LED Circuit](https://media.githubusercontent.com/media/drejkim/potter-pi/master/assets/potter-pi-led-circuit.png)
+![IR LED Circuit](https://media.githubusercontent.com/media/estherjk/potter-pi/master/assets/potter-pi-led-circuit.png)
 
 Refer to the [Raspberry Pi Pinout](https://pinout.xyz/) to determine where the 5V and GND pins are located.
 
@@ -88,6 +88,6 @@ Point the IR LED at the camera. You should see it lighting up! You may need to b
 
 For the permanent setup, [solder the LED to solid wires](https://learn.adafruit.com/lets-put-leds-in-things/soldering) and mount it near the camera. Add another IR LED if you want to enhance the light reflecting off the wand.
 
-![Final IR LED position mounted on top of camera](https://media.githubusercontent.com/media/drejkim/potter-pi/master/assets/potter-pi-setup.jpg)
+![Final IR LED position mounted on top of camera](https://media.githubusercontent.com/media/estherjk/potter-pi/master/assets/potter-pi-setup.jpg)
 
 Now, take your wand and point it at the camera. It should light up! See this [video](https://youtu.be/3yeKurYlRuw).
