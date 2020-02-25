@@ -4,7 +4,7 @@ Welcome to the Potter Pi wiki!
 
 Not sure what to do with your wand after a trip to the Wizarding World of Harry Potter? Try this project. You can control smart home elements by casting spells.
 
-![Potter Pi Setup](https://media.githubusercontent.com/media/drejkim/potter-pi/master/assets/potter-pi-setup.jpg)
+![Potter Pi Setup](https://media.githubusercontent.com/media/estherjk/potter-pi/master/assets/potter-pi-setup.jpg)
 
 ## Acknowledgements
 
