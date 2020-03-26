@@ -45,7 +45,7 @@ Clone & build the project:
 
 ```bash
 git clone https://github.com/jacksonliam/mjpg-streamer.git
-cd mjpg-streamer-experimental
+cd mjpg-streamer/mjpg-streamer-experimental
 make
 sudo make install
 ```
@@ -53,6 +53,7 @@ sudo make install
 Stream the video:
 
 ```bash
+# From mjpg-streamer/mjpg-streamer-experimental
 ./mjpg_streamer -i input_uvc.so -o output_http.so
 ```
 
